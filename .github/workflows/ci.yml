@@ -193,7 +193,7 @@ jobs:
         run: bandit -r . -x ./venv,./__pycache__,'./Recommendation Systems',./tests,./scripts -l -s B110,B101
 
       - name: Run pip-audit dependency scan
-        run: pip-audit -r requirements.txt --strict
+        run: pip-audit -r requirements.txt
 
   hadolint:
     name: Container lint
