@@ -237,7 +237,10 @@ jobs:
         if: always()
         run: |
           python3 - <<'PYEOF'
-          import json
+          import json, os
+          if not os.path.exists('trivy.json'):
+              print('trivy.json not found; skipping diagnostic')
+              raise SystemExit(0)
           data = json.load(open('trivy.json'))
           hits = 0
           for r in data.get('Results', []):
