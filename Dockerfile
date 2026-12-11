@@ -13,7 +13,7 @@ FROM python:3.15-slim AS builder
 
 # System deps for psycopg2-binary and python-magic
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    gcc libpq-dev && \
+    gcc make libpq-dev && \
     rm -rf /var/lib/apt/lists/*
 
 WORKDIR /build
