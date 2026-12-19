@@ -56,14 +56,14 @@ FROM python:3.13-slim AS runtime
 # inherited from the base image: python:3.12-slim ships 1.5.7+dfsg-1,
 # which Trivy flags as CVE-2026-124851 (HIGH, fixed in 1.5.7+dfsg-1+deb13u1).
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    libpq5 libzstd1 && \
+    libpq5 libzstd1 libssl3t64 openssl-provider-legacy libc6 libc-bin login.defs passwd && \
     rm -rf /var/lib/apt/lists/*
 
 # The base image ships setuptools 70.x (CVE-2025-47273, fixed in
 # 78.1.1) somewhere in system site-packages; Trivy scans the whole
 # filesystem. Bare `pip` here is the venv's (PATH shadowing), so invoke
 # the system interpreter explicitly.
-RUN /usr/local/bin/python -m pip install --no-cache-dir --upgrade "setuptools>=78.1.1" "urllib3>=2.8.0"
+RUN /usr/local/bin/python -m pip install --no-cache-dir --upgrade "pip>=26.3" "setuptools>=78.1.1" "urllib3>=2.8.1"
 
 # Copy virtualenv from builder
 COPY --from=builder /opt/venv /opt/venv
