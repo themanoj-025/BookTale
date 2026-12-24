@@ -1,6 +1,13 @@
 # Book-Tale
 
 <p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="Book-Tale launch video preview" width="100%" />
+  </a>
+</p>
+
+
+<p align="center">
   <img src="https://img.shields.io/badge/Book--Tale-Library%20Management-blue?style=for-the-badge" alt="Book-Tale header banner: Library Management System">
 </p>
 
