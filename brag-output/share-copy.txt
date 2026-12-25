@@ -1,3 +1,0 @@
-Book-Tale: A comprehensive, dual-interface library management and patron engagement platform built with Flask, SQLAlchemy, Socket.IO real-time event broadcasting
-
-https://github.com/themanoj-025/Book-Tale
