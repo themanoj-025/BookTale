@@ -15,7 +15,7 @@ services:
       - "5432:5432"
     environment:
       POSTGRES_USER: booktale
-      POSTGRES_PASSWORD: booktale
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-booktale}
       POSTGRES_DB: booktale
     volumes:
       - pgdata:/var/lib/postgresql/data
