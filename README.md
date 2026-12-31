@@ -1,6 +1,12 @@
 # Book-Tale
 
 <p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="Book-Tale launch video preview" width="100%" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Book--Tale-Library%20Management-blue?style=for-the-badge" alt="Book-Tale header banner: Library Management System">
 </p>
 
@@ -17,8 +23,6 @@
 > A comprehensive, dual-interface library management and patron engagement platform built with Flask, SQLAlchemy, Socket.IO real-time event broadcasting, Redis RQ background workers, and a Rich terminal CLI. It streamlines book cataloging, member borrowing workflows, fine settlements, reading progress tracking, and QR code asset tagging across 579 automated tests.
 
 **Status:** Prototype portfolio project. Built to demonstrate full-stack Python application design, dual web and terminal entry points, schema migrations with Alembic, and event-driven background job processing.
-
-<!-- TODO[L2-01]: Capture screenshots of the patron catalog search and admin circulation dashboard; save to docs/assets/screenshots/dashboard.png (owner: Maintainer) -->
 
 <p align="center">
   <a href="#what-it-does">What It Does</a> •
