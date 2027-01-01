@@ -49,7 +49,7 @@ services:
     ports:
       - "5000:5000"
     environment:
-      DATABASE_URL: "postgresql+psycopg2://booktale:booktale@db:5432/booktale"
+      DATABASE_URL: "postgresql+psycopg2://booktale:${POSTGRES_PASSWORD:-booktale}@db:5432/booktale"
       SECRET_KEY: "${SECRET_KEY:-change-me-in-production}"
       FLASK_DEBUG: "False"
       ENABLE_CSRF: "1"
@@ -80,7 +80,7 @@ services:
     command: ["python", "worker.py"]
     restart: unless-stopped
     environment:
-      DATABASE_URL: "postgresql+psycopg2://booktale:booktale@db:5432/booktale"
+      DATABASE_URL: "postgresql+psycopg2://booktale:${POSTGRES_PASSWORD:-booktale}@db:5432/booktale"
       REDIS_URL: "redis://redis:6379/0"
       STORAGE_BACKEND: db
       RQ_QUEUE: "${RQ_QUEUE:-booktale}"
